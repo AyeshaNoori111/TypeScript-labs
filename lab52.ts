@@ -1,0 +1,6 @@
+type Operation = (a: number, b: number) => number;
+const add: Operation = (a, b) => a + b;
+
+const multiply: Operation = (a, b) => a * b;
+console.log("Addition:", add(10, 5));
+console.log("Multiplication:", multiply(10, 5));
